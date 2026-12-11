@@ -76,3 +76,12 @@ print(f"{id_vente}\n{magasin}\n{produit}\n{quantite}\n{prix_unitaire}\n")
 montant_vente= round((prix_unitaire*quantite),2)
 verif_id= id_vente.startswith("V")
 print(f"Vente {id_vente} | {magasin} | {produit} | {quantite} x {prix_unitaire}€ = {montant_vente} €\n Identification valide :{verif_id}")
+
+# Questions de réflexion :
+
+#     Combien de transformations avez-vous appliquées pour passer de la ligne brute au résumé ?
+#          Il y a eu 5 transformation en prenant le split en compte et sans prendre l'affectation en coompte
+#     Lesquelles étaient invisibles à l'oeil nu ?
+#           Les transformations invisible à l'oeil sont les conversions vers des entier ou des floats
+#     Si vous deviez traiter 10 000 lignes comme celle-ci, que faudrait-il que Python sache faire en plus ? (Vous le verrez dans le guide 6.)
+#           Pour 10 000 lignes, python devrait être capable de pouvoir passer d'une ligne à l'autre en lisant les données du csv et avec des boucles.
