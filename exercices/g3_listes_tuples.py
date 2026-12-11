@@ -125,4 +125,4 @@ print('-'.join(jours))
 #     Pourquoi a-t-on fait la correction de l'étape 3 dans une copie et non dans le tuple d'origine ? Quel est l'intérêt de garder la donnée brute ?
 #       On fait la correction dans une copie car on ne peut pas travailler sur un tuple. L'interet de garder la donnée brute est de pouvoir retravailler dessus en cas de besoin.
 #     À l'étape 5, supprimer la plus petite valeur avant de calculer une moyenne : dans quel cas réel est-ce justifié ? Dans quel cas est-ce une manipulation trompeuse ?
-#       C'est justifié dans le cas ou la valeur est incohérente avec par exemple une erreur de saisie. C'est une manipulation trompeuse dans les cas où la valeur aurait totalement sa place et est légitime
+#       C'est justifié dans le cas ou la valeur est incohérente avec par exemple une erreur de saisie. C'est une manipulation trompeuse dans les cas où la valeur aurait totalement sa place et est légitime afin de cacher la réalité
