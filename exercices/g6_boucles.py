@@ -184,12 +184,17 @@ def appli_fin():
     print(ca_magasin_jour,"\n")
 
     # 1. Construction des ensembles de produits pour chaque magasin
-    produits_magasin_clermont = {v["produit"] for v in ventes if v["magasin"] == "Clermont"}
+    # Version classique (plus longue)
+    produits_magasin_clermont = set()
+    for v in ventes:                     # 1. On parcourt les ventes
+        if v["magasin"] == "Clermont":   # 2. On filtre
+            produits_magasin_clermont.add(v["produit"]) # 3. On ajoute le produit à la fin
+
     produits_magasin_issoire = {v["produit"] for v in ventes if v["magasin"] == "Issoire"}
 
     produits_communs = produits_magasin_clermont & produits_magasin_issoire
-    print("Produits du magasin A :", produits_magasin_clermont)
-    print("Produits du magasin B :", produits_magasin_issoire)
+    print("Produits du magasin Clermont :", produits_magasin_clermont)
+    print("Produits du magasin issoire :", produits_magasin_issoire)
     print("Produits vendus dans les deux magasins :", produits_communs, "\n")
 
     id_vente=""
