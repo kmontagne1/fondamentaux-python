@@ -1,0 +1,9 @@
+Synthèse du catalogue au 16/12/2026
+Le nombre de produit est de : 10
+Le prix moyen est : 3.88 €
+Le prix médian est: 3.35 €
+Le produit le plus cher : [('Miel de montagne', 9.9)]
+Le produit le moins cher : [('Eau gazeuse', 0.9)]
+Produit par catégorie {'Fruits et légumes': 2, 'Épicerie': 4, 'Crèmerie': 2, 'Boissons': 2}
+Produit par origine {'Auvergne': 7, 'Rhône-Alpes': 2, 'Camargue': 1}
+Liste des produits d'Auvergne {'Eau gazeuse', 'Lentilles vertes', 'Pommes', 'Miel de montagne', 'Jus de pomme', 'Carottes', 'Fromage de chèvre'}
